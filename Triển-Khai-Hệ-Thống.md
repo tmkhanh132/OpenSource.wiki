@@ -1,2 +1,3 @@
 Triển khai hệ thống trên CMS. (Chưa cài đặt các tính năng được yêu cầu)
-(http://i.imgur.com/FqU5BGZ.png)
+![Cửa Hàng](http://i.imgur.com/89SiMrY.png)
+
