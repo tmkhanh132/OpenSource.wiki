@@ -1,8 +1,8 @@
-Triển khai hệ thống trên CMS. (Chưa cài đặt các tính năng được yêu cầu)
+### Triển khai hệ thống trên CMS. (Chưa cài đặt các tính năng được yêu cầu)
 
 ![Cửa Hàng](http://i.imgur.com/FqU5BGZ.png)
 
-Hệ thông sau khi cài đặt và chỉnh sửa.
+### Hệ thống sau khi cài đặt và chỉnh sửa.
 * Trang chủ
 
 ![Trang chủ](http://i.imgur.com/1h0yPEv.png)
