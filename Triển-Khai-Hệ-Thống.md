@@ -2,9 +2,35 @@ Triển khai hệ thống trên CMS. (Chưa cài đặt các tính năng đượ
 
 ![Cửa Hàng](http://i.imgur.com/FqU5BGZ.png)
 
+Hệ thông sau khi cài đặt và chỉnh sửa.
+* Trang chủ
+
+![Trang chủ](http://i.imgur.com/1h0yPEv.png)
+
+* Trang tìm kiếm
+
+![Tìm kiếm](http://i.imgur.com/J7foUfU.png)
+
+* Trang nhập thông tin thanh toán
+
+![Thông tin thanh toán](http://i.imgur.com/QOlTycx.png)
+
+* Trang xác nhận đơn hàng
+
+![Phương thức thanh toán](http://i.imgur.com/UlC7xlu.png)
+
+* Đa ngôn ngữ- Tiếng Việt
+
+![Đa ngôn ngữ](http://i.imgur.com/1fFe5Hs.png)
+
+Trang thông tin sản phẩm
+
+![Thông tin sản phẩm](http://i.imgur.com/PMyQFOM.png)
+
+
 ### Tổng quan trang web
 
-* Người quản lý phụ trách việc quản lý tài khoản khách hàng, quản lý sản phẩm, quản lý tình hình buôn bán của cửa hàng thông qua chức năng quản lý khách hàng và quản lý sản phẩm của trang web.
+* Người quản lý phụ trách việc quản lý tài khoản khách hàng, quản lý sản phẩm, quản lý đơn hàng, quản lý tình hình buôn bán của cửa hàng thông qua chức năng quản lý khách hàng và quản lý sản phẩm của trang web.
 * Khách hàng mua sản phẩm của cửa hàng. Trang web hổ trợ những tính năng cho khách hàng trong việc mua sản phẩm.
 
 -- Đa ngôn ngữ: trang web sẽ có 2 loại ngôn ngữ là tiếng Anh, tiếng Việt để phục vụ cho khách hàng trong và ngoài nước.
