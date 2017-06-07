@@ -2,7 +2,7 @@
 
 ![Cửa Hàng](http://i.imgur.com/FqU5BGZ.png)
 
-### Hệ thống sau khi cài đặt và chỉnh sửa.
+### Hướng dẫn chức năng cho người sử dụng.
 * Trang chủ
 
 ![Trang chủ](http://i.imgur.com/1h0yPEv.png)
@@ -26,6 +26,25 @@
 Trang thông tin sản phẩm
 
 ![Thông tin sản phẩm](http://i.imgur.com/PMyQFOM.png)
+
+### Hướng dẫn chức năng cho admin.
+* Đăng nhập với vào trang web với username ="admin", password="admin"
+
+![Đăng nhập](http://i.imgur.com/rSDG8WM.png)
+
+* Chức năng quản lý sẩn phẩm (thêm, xóa, sửa)
+
+![quản lý sản phẩm](http://i.imgur.com/0oF841A.png)
+
+* Chức năng quản lý đơn hàng.
+
+![quản lý đơn hàng](http://i.imgur.com/BwWJ280.png)
+
+* Chức năng quản lý tài khoản.
+
+![quản lý tài khoản](http://i.imgur.com/n00va24.png)
+
+
 
 
 ### Tổng quan trang web
