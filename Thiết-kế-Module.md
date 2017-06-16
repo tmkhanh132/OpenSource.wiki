@@ -1,5 +1,5 @@
 
-### Thiết Kế Module Của Nhóm
+### Cập nhật thêm các chức năng mới và thiết kế module của nhóm
 
 * Trang chủ khi chưa giảm giá
 
