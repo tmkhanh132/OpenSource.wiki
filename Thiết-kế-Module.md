@@ -1,11 +1,11 @@
 
 ### Thiết Kế Module Của Nhóm
 
-* Trang chủ khi chưa discount
+* Trang chủ khi chưa giảm giá
 
 ![Trang chủ](http://i.imgur.com/fGOpHxb.png)
 
-* Trang chủ khi discount tất cả sản phẩm Samsung
+* Trang chủ khi giảm giá tất cả sản phẩm Samsung
 
 ![Trang chủ](http://i.imgur.com/OCDn1Du.png)
 
